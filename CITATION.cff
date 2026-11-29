@@ -7,7 +7,7 @@ authors:
     given-names: Nicolò
 repository-code: https://github.com/pandolfonicolo/oeis-proofs
 url: https://github.com/pandolfonicolo/oeis-proofs
-version: 0.2.1
+version: 0.2.0
 date-released: 2026-07-23
 license:
   - MIT
@@ -26,5 +26,5 @@ preferred-citation:
     - family-names: Pandolfo
       given-names: Nicolò
   year: 2026
-  version: 0.2.1
-  url: https://github.com/pandolfonicolo/oeis-proofs/releases/tag/v0.2.1
+  version: 0.2.0
+  url: https://github.com/pandolfonicolo/oeis-proofs/releases/download/v0.2.0/hardin_window_covering_words.pdf

@@ -1,14 +1,16 @@
-# Proof and publication status — 2026-11-01
+# Proof and publication status
 
-| Family | Proved scope | Formal verification | Publication |
-| --- | --- | --- | --- |
-| A242239: one extra position | Generating function, column recurrence, stable rows, Mathar identity for A242235 | Written proof and exact Python checks | Existing public manuscript and OEIS manuscript/source links |
-| A242322: two extra positions | Transfer construction and quartic rows; general minimal recurrence order binomial(k+2,2), even eventually; merged in PR #7 | Written proof and exact symbolic checks | Public manuscript with minimality; merged [PR #7](https://github.com/pandolfonicolo/oeis-proofs/pull/7); OEIS revision 26 approved on October 29 EDT / October 30 UTC |
-| A354766/A278085: four integers and three squares | Primitive product, normalized multiplicativity and prime powers, equality characterization, natural density zero; overlapping conclusions previously established by Su | All 43 modules compiled; 14 final dependency reports use only propext, Classical.choice, Quot.sound | Public reproducible project; A278085 revision 57 approved on October 31 EDT / November 1 UTC; A354766 revision 58 approved with Su's contribution, without our reverted additions |
+OEIS editorial status was checked on November 29, 2026 against the public entries
+and the [OEIS data export](https://github.com/oeis/oeisdata/blob/main/time.txt).
 
-The ten fixed-column sequences attached to the first two general families
-are specializations, not ten additional independent research projects.
-Minimality belongs to A242322; it is not a fourth family.
+| Family | Proved scope | Verification |
+| --- | --- | --- |
+| A242239, one extra position | Generating function, column recurrence, stable rows, and Mathar's identity for A242235 | Written proof and exact Python checks |
+| A242322, two extra positions | Transfer construction, stable quartic rows, and minimal recurrence order `binomial(k+2,2)` for every `k >= 1`, including eventually valid recurrences | Written proof and exact symbolic checks. The minimality proof was merged in [PR #7](https://github.com/pandolfonicolo/oeis-proofs/pull/7). |
+| A354766 and A278085, integer quadruples | Primitive product, normalized multiplicativity, prime-power formulas, fixed-point classification, and natural density zero | Written proof and Lean 4 verification. All 43 modules compiled. The 14 final dependency reports use `propext`, `Classical.choice`, and `Quot.sound`. |
+
+The fixed-column entries A242234–A242238 and A242317–A242321 follow from the
+A242239 and A242322 proofs respectively.
 
 ## Boundaries
 
@@ -42,18 +44,22 @@ scope.
 
 ## OEIS synchronization
 
-Checked against the live OEIS entries and revision histories on 2026-11-01.
-Search-engine snapshots can lag behind these pages.
+| Entry | Latest revision checked | Public record |
+| --- | --- | --- |
+| [A242239](https://oeis.org/A242239) | [12](https://oeis.org/history/view?seq=A242239&v=12) | The entry links the manuscript and source. The formula section still uses empirical labels. |
+| [A242235](https://oeis.org/A242235) | [20](https://oeis.org/history/view?seq=A242235&v=20) | Mathar's identity is still labeled conjectural. The proof is available in the A242239 manuscript. |
+| [A242322](https://oeis.org/A242322) | [26](https://oeis.org/history/view?seq=A242322&v=26) | The credited comment establishes the minimal recurrence order and stable quartic rows. The entry links the manuscript and source. |
+| [A278085](https://oeis.org/A278085) | [57](https://oeis.org/history/view?seq=A278085&v=57) | The approved update includes the proof comment, formulas, manuscript, Lean proof, and a citation to Su. |
+| [A354766](https://oeis.org/A354766) | [58](https://oeis.org/history/view?seq=A354766&v=58) | The approved update credits Su's arithmetic formulas, fixed-point classification, density-zero result, and stronger asymptotic. The earlier proposed update with the alternate derivation and Lean proof was reverted. |
 
-- **A242239:** the public entry retains our manuscript and source links. Its
-  formula section still uses empirical labels. The related A242235 entry
-  still labels Mathar's identity conjectural and does not link our paper.
-- **A242322:** [revision 26](https://oeis.org/history/view?seq=A242322&v=26)
+### Revision history
+
+- **A242322.** [Revision 26](https://oeis.org/history/view?seq=A242322&v=26)
   was approved by Sean A. Irvine on October 29, 2026 at 20:32 EDT
   (October 30 at 00:32 UTC). The public entry credits our comment establishing
   minimal order `(k+1)*(k+2)/2` and stable quartic rows; its manuscript and
   source links are pinned to `fc896fcceae66a180149e05fcd0a8a8e7b0dca4b`.
-- **A278085:** our additions from revisions 48–49 were
+- **A278085.** Our additions from revisions 48–49 were
   [approved as revision 57](https://oeis.org/history/view?seq=A278085&v=57)
   by Michael De Vlieger on October 31, 2026 at 20:19:42 EDT
   (November 1 at 00:19:42 UTC), after Jeff Sponaugle marked revision 56
@@ -62,7 +68,7 @@ Search-engine snapshots can lag behind these pages.
   complete-Lean/source links pinned to
   `080ebfababba28df63e0696019807741e5c0ea92`, together with Su's citation.
   The historical conjecture comment remains alongside the new proof comment.
-- **A354766:** our comment and links from revisions 54–55 were reverted by
+- **A354766.** Our comment and links from revisions 54–55 were reverted by
   Andrew Howroyd in revisions 56–57 on October 22 EDT because another
   contributor's edit was pending. That existing draft was subsequently
   [approved as revision 58](https://oeis.org/history/view?seq=A354766&v=58)

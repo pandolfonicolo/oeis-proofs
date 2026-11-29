@@ -13,10 +13,14 @@ Sequences](https://oeis.org/).
 | [A354766](https://oeis.org/A354766), [A278085](https://oeis.org/A278085) | [Integer quadruples and three squares](projects/a354766-integer-quadruples/) | Multiplicativity, prime-power formulas, equality characterization, and density zero; complete Lean proof |
 
 All three families have complete written proofs for the stated results. The
-A354766/A278085 conclusions also have a complete Lean verification. Internal
-checks and kernel verification are recorded explicitly; external human
-mathematical review remains pending. See [publication status](docs/publication_status.md)
-for the exact scope, publication boundary, and remaining optional conjectures.
+A354766/A278085 package also records a complete Lean 4 verification. Independent
+mathematical review remains pending for all three families.
+
+OEIS links the manuscript and code for A242239. It approved the credited updates
+for A242322 and A278085. The A242235 entry still labels Mathar’s identity a
+conjecture, and the A354766 entry credits Lien-Hung Su’s results. See the
+[proof and publication status](docs/publication_status.md) for the five entry
+revisions, their relationship to the proofs, and the open conjectures.
 
 ## Repository conventions
 
@@ -34,7 +38,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) before adding another project.
 
 Citation metadata is available in [CITATION.cff](CITATION.cff). Cite the
 specific manuscript when using a result from an individual project.
-Versioned public snapshots are archived through Zenodo from GitHub releases.
+The [GitHub releases](https://github.com/pandolfonicolo/oeis-proofs/releases)
+include the versioned public snapshot for A242239.
 
 ## License
 
