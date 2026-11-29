@@ -22,4 +22,6 @@ final_axiom_reports: 14
 recorded_numerical_max_n: 300
 verification: verification/verify_package.py
 ai_assistance: disclosed-in-manuscript
-oeis_submission_status: no-accepted-update-claimed
+oeis_submission_status:
+  A278085: approved-in-revision-57
+  A354766: proposed-update-reverted-before-revision-58
